@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kyc-risk-scoring-rules-engine"
+version = "0.1.0"
+description = "A small rules engine that turns onboarding signals (liveness score, document checks, country, age) into a risk score and a reason list."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["kyc", "risk-scoring", "ekyc", "onboarding", "rules-engine", "fraud-prevention", "compliance"]
+
+[project.scripts]
+risk-rules = "risk_rules.__main__:main"
+
+[tool.setuptools]
+packages = ["risk_rules"]
